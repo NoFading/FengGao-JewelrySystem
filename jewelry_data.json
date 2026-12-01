@@ -29442,5 +29442,16 @@
         "fee": "120",
         "status": "在售",
         "owner": "fenggao"
+    },
+    {
+        "code": "261129001",
+        "name": "足金项链",
+        "category": "项链",
+        "weight": "2.938",
+        "material": "足金999",
+        "price": "5288",
+        "fee": "120",
+        "status": "在售",
+        "owner": "fenggao"
     }
 ]
