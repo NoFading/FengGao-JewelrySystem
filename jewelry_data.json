@@ -29392,5 +29392,49 @@
         "fee": "120",
         "status": "在售",
         "owner": "fenggao"
+    },
+    {
+        "code": "261130001",
+        "name": "足金手镯",
+        "category": "手镯",
+        "weight": "27.91",
+        "material": "AU9999",
+        "price": "50238",
+        "fee": "120",
+        "status": "在售",
+        "owner": "fenggao"
+    },
+    {
+        "code": "261130002",
+        "name": "足金戒指",
+        "category": "戒指",
+        "weight": "5.283",
+        "material": "AU9999",
+        "price": "9509",
+        "fee": "120",
+        "status": "在售",
+        "owner": "fenggao"
+    },
+    {
+        "code": "261130003",
+        "name": "足金吊坠",
+        "category": "吊坠",
+        "weight": "3.913",
+        "material": "AU9999",
+        "price": "7043",
+        "fee": "120",
+        "status": "在售",
+        "owner": "fenggao"
+    },
+    {
+        "code": "261130004",
+        "name": "足金吊坠",
+        "category": "吊坠",
+        "weight": "4.722",
+        "material": "AU9999",
+        "price": "8499",
+        "fee": "120",
+        "status": "在售",
+        "owner": "fenggao"
     }
 ]
