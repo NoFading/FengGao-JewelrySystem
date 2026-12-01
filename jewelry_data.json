@@ -26957,8 +26957,10 @@
         "material": "足金999",
         "price": "0",
         "fee": "0",
-        "status": "在售",
-        "owner": "fenggao"
+        "status": "已售出",
+        "owner": "fenggao",
+        "sold_date": "2026-12-01 08:57:27",
+        "sold_price": "3540"
     },
     {
         "code": "260912001SC",
