@@ -29357,8 +29357,10 @@
         "material": "AU9999",
         "price": "55836",
         "fee": "120",
-        "status": "在售",
-        "owner": "fenggao"
+        "status": "已售出",
+        "owner": "fenggao",
+        "sold_date": "2026-12-01 08:58:07",
+        "sold_price": "36580"
     },
     {
         "code": "261128008",
