@@ -29453,5 +29453,16 @@
         "fee": "120",
         "status": "在售",
         "owner": "fenggao"
+    },
+    {
+        "code": "261129002",
+        "name": "足金吊坠",
+        "category": "项链",
+        "weight": "5.175",
+        "material": "足金999",
+        "price": "120",
+        "fee": "9315",
+        "status": "在售",
+        "owner": "fenggao"
     }
 ]
