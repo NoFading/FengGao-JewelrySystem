@@ -27998,8 +27998,10 @@
         "material": "足金999",
         "price": "6145",
         "fee": "120",
-        "status": "在售",
-        "owner": "fenggao"
+        "status": "已售出",
+        "owner": "fenggao",
+        "sold_date": "2026-12-02 18:05:30",
+        "sold_price": "3505"
     },
     {
         "code": "261001JZ005",
