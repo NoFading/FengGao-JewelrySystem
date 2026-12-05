@@ -29673,5 +29673,49 @@
         "fee": "120",
         "status": "在售",
         "owner": "fenggao"
+    },
+    {
+        "code": "261204001",
+        "name": "足金手串",
+        "category": "手链",
+        "weight": "3.118",
+        "material": "AU9999",
+        "price": "5612",
+        "fee": "120",
+        "status": "在售",
+        "owner": "fenggao"
+    },
+    {
+        "code": "261204002",
+        "name": "足金手串",
+        "category": "手链",
+        "weight": "3.998",
+        "material": "AU9999",
+        "price": "7403",
+        "fee": "120",
+        "status": "在售",
+        "owner": "fenggao"
+    },
+    {
+        "code": "261204003",
+        "name": "足金戒指",
+        "category": "戒指",
+        "weight": "4.016",
+        "material": "AU9999",
+        "price": "7228",
+        "fee": "120",
+        "status": "在售",
+        "owner": "fenggao"
+    },
+    {
+        "code": "261204004",
+        "name": "足金转运珠",
+        "category": "转运珠",
+        "weight": "0.534",
+        "material": "AU9999",
+        "price": "916",
+        "fee": "120",
+        "status": "在售",
+        "owner": "fenggao"
     }
 ]
