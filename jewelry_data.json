@@ -28537,8 +28537,10 @@
         "material": "足金999",
         "price": "11196",
         "fee": "120",
-        "status": "在售",
-        "owner": "fenggao"
+        "status": "已售出",
+        "owner": "fenggao",
+        "sold_date": "2026-12-06 11:57:52",
+        "sold_price": "0"
     },
     {
         "code": "20200807825",
