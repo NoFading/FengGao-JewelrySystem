@@ -27025,8 +27025,10 @@
         "material": "AU9999",
         "price": "7853",
         "fee": "120",
-        "status": "在售",
-        "owner": "fenggao"
+        "status": "已售出",
+        "owner": "fenggao",
+        "sold_date": "2026-12-06 11:41:59",
+        "sold_price": "0"
     },
     {
         "code": "260912005JZ",
