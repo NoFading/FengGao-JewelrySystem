@@ -28518,8 +28518,10 @@
         "material": "足金999",
         "price": "14976",
         "fee": "120",
-        "status": "在售",
-        "owner": "fenggao"
+        "status": "已售出",
+        "owner": "fenggao",
+        "sold_date": "2026-12-06 11:48:54",
+        "sold_price": "0"
     },
     {
         "code": "261001DZ007",
