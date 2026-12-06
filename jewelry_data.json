@@ -25902,8 +25902,10 @@
         "material": "AU916",
         "price": "6962",
         "fee": "0",
-        "status": "在售",
-        "owner": "fenggao"
+        "status": "已售出",
+        "owner": "fenggao",
+        "sold_date": "2026-12-06 11:19:14",
+        "sold_price": "0"
     },
     {
         "code": "260827XL003",
