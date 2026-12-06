@@ -28644,8 +28644,10 @@
         "material": "足金9999",
         "price": "15355",
         "fee": "120",
-        "status": "在售",
-        "owner": "fenggao"
+        "status": "已售出",
+        "owner": "fenggao",
+        "sold_date": "2026-12-06 10:20:22",
+        "sold_price": "0"
     },
     {
         "code": "260920004SZ",
