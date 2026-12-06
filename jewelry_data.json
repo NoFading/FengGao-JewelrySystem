@@ -28223,8 +28223,10 @@
         "material": "AU9999",
         "price": "11613",
         "fee": "120",
-        "status": "在售",
-        "owner": "fenggao"
+        "status": "已售出",
+        "owner": "fenggao",
+        "sold_date": "2026-12-06 11:08:59",
+        "sold_price": "0"
     },
     {
         "code": "260911042ZYZ",
