@@ -30296,5 +30296,16 @@
         "fee": "120",
         "status": "在售",
         "owner": "fenggao"
+    },
+    {
+        "code": "261218002",
+        "name": "足金戒指",
+        "category": "戒指",
+        "weight": "5.734",
+        "material": "足金999",
+        "price": "10321",
+        "fee": "120",
+        "status": "在售",
+        "owner": "fenggao"
     }
 ]
