@@ -1015,9 +1015,11 @@
         "weight": "1.16",
         "price": "3300",
         "fee": "0",
-        "status": "在售",
+        "status": "已售出",
         "owner": "fenggao",
-        "material": "AU9999"
+        "material": "AU9999",
+        "sold_date": "2026-12-22 10:05:37",
+        "sold_price": "0"
     },
     {
         "code": "260707070",
